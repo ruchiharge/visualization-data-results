@@ -1,0 +1,1255 @@
+Info visualization
+Scientific visualization
+Visual analytics
+
+Data types
+-	Nominal
+-	Ordered data
+-	Interval data
+-	Ratio data ( zero fixed)
+Stock Chart Visualization- Represents two quantitative data dimensions: time (interval data) on the x-axis and price in dollars on the y-axis.
+Both data types are mapped to position, which is an effective and clear mapping for this chart.
+William Playfair's 1786 Graph- Displays four data dimensions: year (quantitative) on the x-axis, imports and exports (quantitative) on the y-axis, and balance of trade (nominal or ordinal) mapped to color and area. The use of position for quantitative data and color/area for nominal or ordinal data demonstrates good mapping choices.
+US Stock Market Tree Map- Visualizes four variables: market capitalization (quantitative) mapped to rectangle area, market sector (nominal) mapped to rectangle position, gain/loss status (nominal/ordinal) represented by color hue, and magnitude of gain/loss (quantitative) shown by color value.
+This combination of visual attributes effectively conveys multiple data types in a compact space-filling layout.
+
+Mapping Data Types to Visual Attributes
+•	Univariate data (single variable) can be visualized using dot plots, line plots, bar graphs, or box plots.
+•	Bivariate quantitative data is commonly represented with scatter plots, showing relationships between two variables.
+Challenges with Higher Dimensions
+•	Visualizing three quantitative variables using 3D scatter plots can be problematic due to difficulty perceiving depth on a 2D surface.
+•	A better approach is to use a 2D scatter plot for two variables and represent the third variable with visual attributes like area, color, or shape.
+Multidimensional Data Visualization
+•	For three variables, the third dimension can be encoded using color, size, or shape, but this increases design complexity.
+•	There is a perceptual limit to how many variables can be effectively displayed in a single image; Bertin noted that images have only three dimensions, which is a barrier for direct visualization of higher-dimensional data.
+•	The lecture sets the stage for exploring solutions to visualize multidimensional data in the next session.
+
+
+This lecture focuses on effective visual encoding in data presentation, emphasizing the importance of spatial position for representing quantitative data.
+Effective Visual Presentation
+•	Line graphs are faster and more accurate for interpreting quantitative data compared to color coding.
+•	Visual representations must be expressive and avoid implying incorrect relationships, such as false ordinal rankings.
+Techniques to Enhance Spatial Encoding
+•	Composition: Using orthogonal axes to create a 2D metric space for data alignment.
+•	Alignment: Repeating an axis in different positions to represent multiple data dimensions.
+Advanced Spatial Encoding Methods
+•	Folding: Extending an axis into an orthogonal dimension to continue data representation.
+•	Recursion: Repeatedly subdividing space to encode more information.
+•	Overloading: Reusing the same spatial area to represent different data sets.
+This concludes the section on visual encoding, preparing learners to move on to visual perception topics.
+
+
+
+This lecture focuses on how humans estimate magnitude in visual perception and its implications for designing effective visualizations.
+Magnitude Estimation and Power Law
+•	Humans tend to underestimate area and volume differences visually, as demonstrated by experiments comparing circle sizes.
+•	Stanley Stevens formalized the power law of perception, showing near-accurate length estimation but underestimation for area and volume.
+Cartographic Scaling and Visual Attributes
+•	Cartographers use apparent magnitude scaling to represent quantitative data accurately using area.
+•	Psychophysics research shows humans estimate magnitude most accurately with position on a common scale, followed by length, slope, and angle.
+Accuracy of Visual Attributes for Quantitative Data
+•	Humans are less accurate at estimating area, volume, and especially color for magnitude judgments.
+•	Hue, saturation, and value are poor choices for representing quantitative data due to low perceptual accuracy.
+Conclusion on Visual Perception in Design
+•	Understanding visual perception mechanisms helps improve visualization design.
+•	Applying this knowledge leads to more accurate and effective data displays.
+
+
+
+This lecture focuses on the step-by-step process of evaluating a data visualization effectively.
+Purpose and Audience Consideration
+•	Identify the purpose of the visualization: to educate, inform, or explore.
+•	Understand the intended audience, whether general public or specialists, as this influences the evaluation.
+Initial Reaction and Detailed Examination
+•	Note your initial emotional reaction but also analyze the visualization objectively.
+•	Assess what aspects work well and what do not in the visualization.
+Insight and Comparative Value
+•	Determine if the visualization provides new insights beyond the original data or text.
+•	Consider if an alternative visualization might communicate the information more effectively.
+Design and Cognitive Effort
+•	Evaluate if the design is aesthetically pleasing and understandable quickly or after some study.
+•	Check if the visualization reveals trends, patterns, or outliers and supports effective comparisons.
+Accuracy and Visual Components
+•	Assess whether the visualization distorts or omits important information.
+•	Verify proper use of visual elements like lines, color, position, labels, and legends to represent data accurately.
+
+In this assignment, you will analyze criminal incident data from Seattle or San Francisco to visualize patterns and, if desired, contrast and compare patterns across the two cities.
+You will produce a blog-post-style visual narrative consisting of a series of visualizations interspersed with sufficient descriptive text to make a convincing argument.
+The assignment will be assessed by peer review. The rubric for assessment will include questions about the effectiveness and clarity of your argument, your use of visualization, and the completeness of your analysis. Reproducibility will also be considered, but will be evaluated subjectively -- peer reviewers will not be asked to recreate your results.
+Project Title
+
+Please submit the url to your submission. It is your responsibility to make sure the url is publicly accessible and resolvable to either a pdf file or a rendered html page. Your submission must not require any other special software or any account to be created to access it online.
+URL
+ This course item introduces the topic of ethics and privacy in data science, emphasizing its complexity and importance through a real-world example.
+Ethics and Privacy Overview
+•	The module aims to provide an overview of key concepts in ethics and privacy related to big data and data science.
+•	It motivates learning through real-world examples and technical insights to build intuition for ethical application.
+Case Study: Barrow, Alaska Alcohol Study
+•	A 1979 study in Barrow, Alaska, a Native American community, assessed alcohol use and its social impact.
+•	The study involved interviews, psychological tests, and cultural identity assessments but was released without community consent or representation.
+Ethical Issues and Consequences
+•	The study's public release caused harm by stigmatizing the community, damaging its reputation, and affecting financial opportunities.
+•	It highlights the importance of ethical research practices, community involvement, and sensitivity to cultural and social contexts in data science.
+
+This lecture discusses the ethical challenges and considerations in data science, particularly focusing on privacy, harm, and the importance of ethical guidelines.
+Ethical Issues in Data Studies
+•	Studies can cause harm even without leaking personally identifiable information, as entire groups may be stigmatized or financially impacted.
+•	Methodological biases, such as confirmation bias, can affect study design and outcomes, raising ethical concerns.
+Importance of Ethics in Data Science
+•	Ethical decision-making is crucial in choosing which projects to pursue and how to conduct them responsibly.
+•	Data scientists need an ethical "sixth sense" to recognize potential harms and red flags beyond technical privacy guarantees.
+Codes of Conduct and Privacy Guarantees
+•	Codes of conduct are emerging to guide data scientists in ethical behavior amid increasing data availability and capabilities.
+•	Formal privacy guarantees like differential privacy provide technical means to protect data, but ethical considerations extend beyond technical solutions.
+
+
+This lecture segment focuses on the ethical considerations in data science, emphasizing the distinction between principles and rules in guiding ethical behavior.
+Principles vs. Rules in Ethics
+•	Principles are broad guidelines that appeal to people's beliefs and values, while rules are specific, enforceable directives.
+•	The speaker favors principles over strict rules, noting that rules require formal guarantees and proofs, which can be limiting.
+Ethical Violations in the Barrow Study Example
+•	The Barrow study followed existing rules but violated ethical principles by prioritizing the researchers' interests over those of subjects, clients, and society.
+•	This highlights the importance of ethical principles beyond mere rule compliance.
+Codes of Conduct in Data Science
+•	Various codes of conduct exist, though not many and no universal agreement yet, reflecting the field's relative newness.
+•	The American Statistical Association's code is highlighted for its maturity and detailed breakdown of responsibilities to stakeholders such as funders, clients, research subjects, colleagues, and the broader community.
+Key Aspects of the ASA Code of Conduct
+•	Professionalism includes relevance, staying current, appropriate methodology, and guarding against bias in analysis.
+•	Respect for intellectual property, disclosure of conflicts of interest, and rigorous standards for expert testimony are emphasized.
+•	These guidelines aim to foster ethical behavior by considering all stakeholders involved in data science projects.
+This lecture focuses on the ethical responsibilities of data scientists toward funders, clients, employers, and research subjects.
+Responsibilities to Funders, Clients, and Employers
+•	Present clients or employers with alternative statistical approaches that vary in scope, cost, or precision when appropriate.
+•	Clearly state qualifications, respect different roles, apply scientific sampling and analysis without predetermining outcomes, and guard privileged information carefully.
+Responsibilities to Research Subjects
+•	Understand and comply with institutional review board rules for human subjects and consider all ethical issues involved.
+•	Avoid using excessive or inadequate numbers of research subjects to minimize cost, risk, and imposition on their time and privacy.
+•	Anticipate secondary and indirect uses of data, such as media exposure, and consider potential harm.
+•	Ensure independent ethical review of research protocols and continuous monitoring, possibly by appointing an ethics officer within the team.
+
+This lecture discusses ethical responsibilities and codes of conduct relevant to statisticians and data scientists, emphasizing the importance of communication, competence, and integrity in their work.
+Responsibilities to Research Team and Colleagues
+•	Inform colleagues from other disciplines about relevant statistical ethics to prevent misuse of methods.
+•	Promote proper use of statistics and respect ethical obligations of professionals from other fields.
+Responsibilities to Other Statisticians and Practitioners
+•	Assess methods fairly when reviewing others' work and offer training when needed.
+•	Avoid compromising statistical validity for expediency, balancing quality and efficiency.
+Responsibilities of Employers and Organizations
+•	Recognize that valid statistical results may not always align with the expectations of those commissioning studies.
+•	Be aware of publication bias risks where unfavorable results might be suppressed.
+Comparison of Codes of Conduct
+•	The ASA code is mature and comprehensive, focusing on stakeholders and potential harms.
+•	The Data Science Association code highlights competence, legal vs. ethical tensions, client communication, confidentiality, and conflicts of interest.
+•	Certified Analytics Professional code also emphasizes parties involved and potential harms, reinforcing the importance of ethical awareness in data science work.
+
+
+
+This lecture segment focuses on the role of ethical principles and rules in guiding behavior around data privacy, particularly in the context of sensitive information like medical and student data.
+Ethical Principles and Codes of Conduct
+•	Codes of conduct serve as high-level ethical guidelines for behavior in data science.
+•	These codes often include general principles rather than detailed rules.
+Specific Rules and Regulations
+•	HIPAA governs the handling of sensitive patient medical data, emphasizing security and privacy rules.
+•	FERPA regulates student data privacy, such as restrictions on sharing grades.
+Challenges with Rules like HIPAA
+•	HIPAA distinguishes between unauthorized access (security rule) and inappropriate authorized access (privacy rule).
+•	The rules can be ambiguous, difficult to implement fully, and sometimes create unintended barriers, such as patients struggling to share their own data with researchers.
+Balancing Formal Guarantees and Ethical Guidance
+•	The lecture suggests that relying solely on laws like HIPAA can lead to gaps and perverse incentives.
+•	A combination of formal guarantees and broad ethical codes of conduct is more effective for guiding responsible data practices.
+Next Steps
+•	The course will proceed to formalize the privacy problem and explore its limitations in more detail.
+
+
+This lecture focuses on the technical approaches to protecting privacy in data science, contrasting them with ethical codes of conduct.
+Technical Approaches to Privacy
+•	Privacy protection methods include controlling data access, restricting queries via APIs, adding noise to data (perturbation), secure multi-party computation (e.g., homomorphic encryption), and anonymization.
+•	The lecture emphasizes two main approaches: controlling access and anonymization, explaining their practical applications and limitations.
+Anonymization and K-Anonymity
+•	K-anonymity ensures that each record in a dataset is indistinguishable from at least k-1 others, providing anonymity within clusters.
+•	Techniques to achieve k-anonymity include suppression (removing or redacting identifiers) and generalization (replacing specific values with ranges or categories).
+Limitations and Practical Considerations
+•	Simply removing identifiers is insufficient due to multiple ways to identify individuals.
+•	K-anonymity and related methods offer some privacy but are ultimately weak guarantees.
+•	Balancing privacy with data utility is challenging, and no method guarantees complete privacy protection.
+This lecture discusses privacy leaks in high-dimensional datasets using real-world examples.
+Privacy Leak Examples
+•	Netflix Prize dataset: Movie preferences were anonymized but could be deanonymized due to the high-dimensional, sparse nature of the data where each movie rating acts as a unique identifier.
+•	AOL search data: Even after removing usernames, search queries revealed personal information, showing that anonymization was insufficient.
+High-Dimensional Sparse Data
+•	High-dimensional data has many features (e.g., movies or words), making individual profiles unique and sparse.
+•	The curse of dimensionality means data points become more distinct as dimensions increase, aiding identification.
+Combining Data Sources for Identification
+•	Privacy breaches often occur by linking a high-dimensional dataset with another public dataset.
+•	For example, matching Netflix profiles with IMDb data or using a phonebook to identify AOL users based on search terms and location clues.
+These examples highlight the challenges of protecting privacy in large, complex datasets and the importance of considering data sparsity and external information in privacy risk assessments.
+This lecture discusses the challenges and limitations of privacy protection in data sharing and analysis.
+Privacy Risks from Data Re-identification
+•	An example is given where Massachusetts Governor's medical data was re-identified using public voter registration data by linking birthdate, gender, and ZIP code.
+•	It is noted that combinations of seemingly innocuous data points like ZIP code, birthdate, and sex can uniquely identify a large portion of individuals.
+Challenges in Privacy Protection
+•	High-dimensional data and the combination of multiple datasets make privacy protection difficult.
+•	Most privacy methods do not adequately address these challenges, especially the risk from combining multiple public datasets.
+•	Controlling or reasoning about all possible external data sources is practically intractable.
+Formalizing Privacy Problems
+•	The lecture introduces notation to describe populations, data sources, and queries on data.
+•	A naive privacy condition where the inclusion or exclusion of an individual's data does not affect query results is shown to be impossible to achieve without rendering results useless.
+•	Early definitions of privacy protection from the 1970s are discussed and shown to be impractical in real-world data contexts.
+Overall, the lecture highlights the complexity of ensuring privacy in data science, especially given the availability of external data sources and the nature of data queries.
+This lecture discusses the challenges and concepts related to privacy guarantees in data science, focusing on the limitations of protecting individual privacy when releasing study results and introducing the concept of differential privacy.
+Privacy Challenges in Data Release
+•	Releasing study results can reveal private information indirectly, as population-level trends may disclose secrets about individuals even if their data is not explicitly included.
+•	Examples include stigmatization effects in studies like the Barrow, Alaska case and insurance companies inferring health risks from publicized research findings.
+Limitations of Privacy Guarantees
+•	It is impossible to guarantee that no private information about an individual can be inferred from released results because population data inherently carries information about individuals.
+•	Guaranteeing that an individual's data does not affect results at all would render the data useless, while releasing results without individual data can still cause harm.
+Differential Privacy Concept
+•	Differential privacy provides a formal guarantee that the probability of any result occurring is nearly the same whether or not an individual's data is included.
+•	This is achieved by adding noise to the data, ensuring that the presence or absence of any single individual's data does not significantly change the outcome.
+•	The privacy parameter (often denoted as sigma) controls the balance between privacy and data utility, with smaller values providing stronger privacy but less utility.
+Explain this topic in simple terms
+Understanding Differential Privacy: A Simple Explanation
+Imagine you have a secret, like your favorite ice cream flavor, and you want to share some information about a group of people’s favorite flavors without anyone being able to figure out your secret just by looking at the shared information. Differential privacy is a way to do this by adding a little bit of “noise” or randomness to the data before sharing it. This noise makes it hard for anyone to tell if your specific information was included or not, so your privacy is protected.
+Think of it like blending your favorite ice cream into a big mixed smoothie with everyone else’s flavors. Even if someone tastes the smoothie, they can’t pick out your exact flavor because it’s mixed in with a bit of extra randomness. The goal is to make sure the overall result (the smoothie) is almost the same whether or not your flavor is included, so no one can guess your secret just by looking at the final mix.
+Is there any other part of this topic or related ideas you’d like me to explain?
+Give me real-life examples
+Certainly! Let's connect the key concept of differential privacy from the lecture to a real-life example in the healthcare industry, which is a common and impactful area for data privacy concerns.
+Example: Protecting Patient Data in Healthcare Research
+•	Scenario: A hospital wants to publish research results about the effectiveness of a new treatment for diabetes. They collect data from thousands of patients, including sensitive information like age, gender, medical history, and treatment outcomes.
+•	Privacy Challenge: Even if the hospital publishes only aggregated results (like average improvement rates), someone might infer private information about an individual patient if they know certain facts about that patient (e.g., their age or gender). This could lead to privacy violations, similar to the Barrow, Alaska example in the lecture.
+•	Applying Differential Privacy: To protect patient privacy, the hospital adds carefully calibrated noise to the published results. This means the published statistics are almost equally likely whether or not any single patient's data is included. So, an attacker cannot confidently determine if a particular patient's data influenced the results.
+•	Why This Matters: This approach ensures that patients' participation does not increase their risk of privacy loss, encouraging more people to contribute data for research without fear. It balances the utility of the research findings with strong privacy guarantees.
+•	Connection to the Lecture: This example illustrates the core idea that differential privacy provides a guarantee that the presence or absence of any individual's data does not significantly affect the published results, protecting individuals from privacy breaches even when aggregate data is released.
+If you share your current occupation or industry of interest, I can provide more tailored examples relevant to your field!
+Give me practice questions
+Sure! Here are five practice questions based on the lecture content about differential privacy and data privacy guarantees:
+1.	True/False: If the published results of a study reveal a strong trend in a population, it is impossible to prevent someone from learning private information about an individual in that population.
+2.	Multiple Choice: Which of the following best describes the main idea behind differential privacy?
+o	A) Publishing raw data without any modifications.
+o	B) Adding noise to the data so that the results are almost equally likely whether or not any individual's data is included.
+o	C) Guaranteeing that no information about the population is revealed.
+o	D) Removing all individual data before analysis.
+3.	Open-Ended: Explain why it is not possible to guarantee that releasing study results will never reveal any new information about an individual.
+4.	Open-Ended: What does it mean when we say the ratio of probabilities in differential privacy is close to 1? Why is this important?
+5.	True/False: If the probability of a result with or without an individual's data is exactly the same, then the data has no utility.
+ 
+This lecture explains the concept of global sensitivity in the context of protecting individual privacy when releasing survey data.
+Global Sensitivity and Neighboring Datasets
+•	Neighboring datasets differ by only one individual's record, representing two possible worlds: one where the individual participates and one where they do not.
+•	The global sensitivity of a query function F is the maximum difference in the query's output between any two neighboring datasets.
+Counting Queries and Sensitivity
+•	For a simple count query (e.g., how many students drink on weekends), the maximum difference between neighboring datasets is at most one.
+•	This maximum difference is called the global sensitivity (ΔF), which is 1 for this count query.
+Vector Queries and L1 Norm
+•	When queries return multiple results (a vector), the global sensitivity is the maximum L1 norm of the difference between query results on neighboring datasets.
+•	The L1 norm is the sum of the absolute differences across all query results.
+Example with Multiple Attributes
+•	Considering queries about students drinking on weekends and being on financial aid, the global sensitivity can be higher (e.g., 2) depending on the combination of attributes.
+•	This illustrates how sensitivity depends on the nature and number of queries asked.
+Explain this topic in simple terms
+Global Sensitivity: A Simple Explanation
+Imagine you want to know how many students drink on weekends, but you also want to keep each student's privacy safe. To do this, you think about two possible worlds: one where a student joins the survey and one where they don't. If the student drinks on weekends, the total count might be 41 with them and 40 without them. The biggest difference between these two worlds is just one student.
+Now, think about asking more questions, like how many students are on financial aid too. The difference could be zero, one, or even two, depending on the student's answers. We measure this difference using something called "global sensitivity," which looks at the biggest change in results when just one student's data changes. This helps us understand how much a single person's data can affect the overall answers while keeping privacy in mind.
+Is there any other part of this topic you'd like me to explain?
+Give me real-life examples
+Certainly! Let's connect the concept of "global sensitivity" from the lecture to a real-life example in the healthcare industry, which is a common and impactful field.
+Example: Protecting Patient Data in Hospital Surveys
+•	Scenario: A hospital conducts a survey to understand how many patients experience a particular side effect from a medication. They want to share the survey results with researchers but must protect individual patient privacy.
+•	Connection to Global Sensitivity: The hospital considers two possible datasets: one including a specific patient's data and one without it. If the patient experienced the side effect, the count might be 50 with their data and 49 without it. The difference is at most one, which is the global sensitivity for this count query.
+•	Why This Matters: By understanding this sensitivity, the hospital can add just enough noise to the data before releasing it, ensuring that no single patient's participation significantly changes the results. This protects privacy while still allowing researchers to analyze trends.
+•	Extending to Multiple Questions: If the survey also asks about other side effects or patient demographics, the hospital looks at the combined differences across all these questions (using the L1 norm). This helps them understand the overall sensitivity and how much noise to add to maintain privacy across multiple data points.
+This example shows how the concept of global sensitivity helps balance data utility and privacy in real-world healthcare data sharing.
+This lecture explains how differential privacy is achieved by adding noise to query results, focusing on counting queries and their sensitivity.
+Counting Queries and Sensitivity
+•	Many data analyses can be reduced to counting queries, such as histograms, clustering, and decision trees.
+•	Global sensitivity measures how much a query's output can change when a single individual's data is added or removed.
+Adding Noise for Privacy
+•	To ensure differential privacy, noise is added to query results so that an observer cannot determine whether any individual's data was included.
+•	The amount of noise depends on the query's sensitivity and the privacy parameter epsilon, which controls the privacy-accuracy tradeoff.
+Laplacian Noise Mechanism
+•	Laplacian noise, characterized by a peak distribution formed by two exponential functions, is commonly used.
+•	The noise scale parameter is set based on the global sensitivity and epsilon, while the position parameter centers the noise around the true query result.
+give me formulas used in this lecture
+Certainly! Here are the key formulas related to the noise addition in differential privacy from the lecture:
+1.	Laplacian Noise Probability Density Function (PDF):
+[ f(x \mid \mu, b) = \frac{1}{2b} \exp\left(-\frac{|x - \mu|}{b}\right) ]
+•	( \mu ) is the position parameter (center of the distribution).
+•	( b ) is the scale parameter (controls spread).
+2.	Scale Parameter ( b ) in terms of privacy and sensitivity:
+[ b = \frac{\Delta F}{\epsilon} ]
+•	( \Delta F ) is the global sensitivity of the query function.
+•	( \epsilon ) is the privacy parameter controlling the privacy-accuracy tradeoff.
+These formulas define how Laplacian noise is calibrated and added to query results to achieve differential privacy. Would you like me to explain any part of these formulas further?
+Explain this topic in simple terms
+Understanding Adding Noise for Privacy Protection
+In this lesson, we learned about how to protect people's privacy when sharing data by adding a bit of "noise" or randomness to the answers we give. Imagine you have a jar of candies and you want to tell your friend how many candies are inside without revealing the exact number. You might say "around 50" instead of "exactly 47" to keep it a little secret. Similarly, when we count things in data, like how many males or females are in a group, we add some noise to the count so no one can tell if a particular person was included or not. This helps keep individual information private.
+The amount of noise we add depends on two things: how sensitive the question is (like how much the answer changes if one person is added or removed) and a privacy setting called epsilon, which is like a privacy budget. The noise we add follows a special pattern called the Laplace distribution, which looks like two hills back to back. The more sensitive the data or the stricter the privacy budget, the more noise we add to keep things safe. This way, we can share useful information without risking anyone's privacy.
+ 
+This lecture explains how the Laplacian distribution is used to achieve differential privacy when answering queries on sensitive data.
+Laplacian Noise Mechanism
+•	The Laplacian distribution is parameterized by scale b = Δf/ε and mean μ equal to the true function value on the dataset.
+•	Adding noise drawn from this distribution to the true query result produces a privatized answer that obscures individual contributions.
+Privacy Guarantee and Intuition
+•	The mechanism ensures that the probability ratio of outputs from neighboring datasets differs by at most e^ε, satisfying differential privacy.
+•	Larger sensitivity Δf or smaller privacy parameter ε results in more noise and greater uncertainty about which dataset produced the output.
+Implementation in Query Systems
+•	Each query result is computed on the dataset and then perturbed by adding Laplacian noise before returning.
+•	This approach can be used in APIs or databases to answer counting queries while protecting individual privacy.
+Alternative Mechanisms
+•	Laplacian noise is one method to achieve differential privacy, but other mechanisms exist with different properties.
+•	The choice depends on the application and mathematical convenience.
+Historical Context
+•	Research on differential privacy and noise mechanisms peaked around 2010, with many papers exploring various approaches.
+Overall, the lecture provides a foundational understanding of how Laplacian noise is applied to protect privacy in data analysis.
+tell me important formulas used here
+Here are the important formulas from the lecture related to Laplacian noise and differential privacy:
+•	Scale parameter of Laplacian noise: [ b = \frac{\Delta f}{\epsilon} ] where:
+o	(\Delta f) = global sensitivity of the query function
+o	(\epsilon) = privacy parameter (smaller means stronger privacy)
+•	Privatized query result: [ R = f(D) + \text{Laplace}(b) ] where:
+o	(f(D)) = true query result on dataset (D)
+o	(\text{Laplace}(b)) = random noise drawn from Laplacian distribution with scale (b)
+•	Differential privacy condition: [ \frac{P[R = r \mid D_1]}{P[R = r \mid D_2]} \leq e^\epsilon ] where:
+o	(D_1) and (D_2) are neighboring datasets differing by one individual
+o	(P[R = r \mid D]) is the probability that the privatized result equals (r) given dataset (D)
+These formulas capture how noise is calibrated to sensitivity and privacy level to ensure differential privacy.
+ 
+This lecture discusses the concept of differential privacy, its motivations, strengths, and limitations in providing formal technical guarantees for privacy protection in data analysis.
+Differential Privacy Motivation and Definition
+•	Differential privacy aims to provide formal privacy guarantees that do not depend on assumptions about external data sources an attacker might have.
+•	It addresses the problem that privacy attacks often combine multiple data sources, unlike earlier approaches that ignored this aspect.
+Challenges with Differential Privacy
+•	It works well for low sensitivity queries like counting queries but struggles with high sensitivity queries such as sums or maximum values, where individual data points can significantly affect results.
+•	Designing effective differentially private mechanisms for such queries is complex and may require adding so much noise that the utility of the data is compromised.
+Adaptive Querying and Privacy Budget
+•	Differential privacy must consider adaptive querying, where multiple queries are asked sequentially, potentially revealing more information by combining noisy answers.
+•	The privacy guarantee degrades linearly with the number of queries (K), leading to the concept of a privacy budget that limits the total allowable privacy loss.
+•	Managing privacy budgets is challenging, especially when users can collude or hide identities, and excessive noise to maintain privacy can reduce data usefulness.
+Overall, differential privacy remains a promising approach for formal privacy guarantees but has practical limitations related to query types and repeated querying scenarios.
+This lecture focuses on the importance of reproducibility in data science, emphasizing its role as a scientific research process that requires transparency and verification.
+Foundations of Reproducibility
+•	Data science is fundamentally a scientific exercise involving hypotheses, data gathering, and testing.
+•	Scientific skepticism demands that claims be independently verifiable to be credible.
+Challenges and Historical Context
+•	Reproducibility has been a core principle since the 1660s with Robert Boyle and the Royal Society.
+•	Despite advances in computational tools, reproducibility has become more challenging in data-intensive research.
+Reproducibility in Industry and Compliance
+•	In commercial settings, reproducibility supports defensible decision-making and internal communication.
+•	External pressures include compliance, audits, and legal requirements to maintain reproducible quantitative analyses.
+This lecture discusses the challenges and importance of reproducibility in scientific research and data science.
+Reproducibility Challenges in Research
+•	Multiple studies in pharmaceuticals, cancer, psychology, economics, and automotive emissions have shown low reproducibility rates, highlighting a widespread problem.
+•	Overfitting in computational finance is a major issue where models fit historical data perfectly but fail to predict future outcomes, often due to lack of scientific rigor and integrity.
+Defining the Gold Standard for Reproducibility
+•	The ideal reproducibility scenario involves others replicating experiments using the exact same environment, including software, hardware, and conditions.
+•	This ideal is difficult to achieve fully, but virtual machines can help approximate this standard by preserving the experimental environment.
+Approaches and Tools for Reproducibility
+•	The lecture skips detailed discussion of specialized tools, best practices like version control, and software engineering principles, focusing instead on the role of cloud computing.
+•	Cloud computing, whether public or private, is presented as a practical and effective platform for supporting reproducible data science experiments, especially with large datasets and complex infrastructures.
+Give me real-life examples
+Certainly! Based on the course content about reproducibility in data science and scientific research, here is a real-life example that connects well with the key ideas presented:
+•	Example: Pharmaceutical Drug Development and Reproducibility
+o	Why it's relevant: The course mentions Bayer researchers struggling to reproduce important pharmaceutical studies. In drug development, reproducibility is critical because it ensures that experimental results are reliable and can be trusted before drugs reach patients.
+o	Breakdown:
+	When a pharmaceutical company develops a new drug, multiple labs must be able to reproduce the same experimental results using the exact protocols, software, and data environments.
+	If one lab finds a promising result but others cannot reproduce it, the drug's efficacy and safety claims become questionable.
+	This is why maintaining the same software environment, data versions, and experimental procedures is essential—just like the course suggests using virtual machines or cloud computing to preserve the exact conditions.
+	Without reproducibility, companies risk investing in ineffective or unsafe drugs, which can lead to costly failures and harm to patients.
+	This example highlights the importance of scientific integrity and reproducibility protocols to ensure trustworthy outcomes in real-world applications.
+If you share your current occupation or industry of interest, I can provide examples more tailored to your field! 
+This lecture shares an anecdote about a practical application of computing technology in ocean-going vessels to support scientific research and operations.
+Project Background and Purpose
+•	The project involved creating a compact computing device called the "ocean appliance" to distribute and run software on ships without requiring users to install or manage it.
+•	The device handled data acquisition, analysis, storage, visualization, and served web interfaces for researchers and operators on board.
+Technical and Operational Details
+•	The appliance was inexpensive and designed to operate reliably in challenging shipboard environments with limited user expertise.
+•	It connected to the ship's network and power, providing a consistent computing environment regardless of the ship's onboard hardware capabilities.
+Scientific and Communication Benefits
+•	The system enabled coordinated and adaptive sampling among multiple vessels, allowing researchers to study phenomena across different locations simultaneously.
+•	Ship-to-ship telemetry extended communication range beyond direct ship-to-shore links, facilitating real-time data sharing and monitoring despite limitations like Earth's curvature and satellite coverage.
+explain this lecture in detail
+This lecture shares an anecdote about a practical application related to virtualization and distributed computing in ocean-going vessels.
+Project Background and Purpose
+•	In 2007, a project called the "ocean appliance" was developed to distribute software to field stations on ships.
+•	The goal was to avoid requiring ship engineers to install software themselves due to security, skill limitations, and debugging challenges.
+•	The software included a database system, telemetry for sensor data, web interfaces for researchers, and shipboard computing tasks like data analysis and visualization.
+Technical Setup and Environment
+•	The ocean appliance was a compact, inexpensive device (~$500) that could be easily installed on ships by plugging into the ship's network and power.
+•	It provided a controlled environment to ensure consistent software performance across different ships with varying computing capabilities.
+•	The device handled data acquisition, safe storage, telemetry back to shore, and served as an application server for laptops on board.
+Operational Use and Challenges
+•	The system supported coordinated and adaptive sampling among multiple vessels to study common ocean phenomena.
+•	Coordinating multiple ships was challenging due to funding and scheduling constraints, often requiring shared ship time among projects.
+•	Ship-to-ship telemetry extended communication range beyond the curvature of the earth, enabling real-time data sharing among vessels and shore scientists.
+•	This approach helped overcome limitations of satellite communication and long-range radio, which had restricted coverage.
+Overall, the lecture illustrates how virtualization and dedicated hardware solutions can facilitate reliable, coordinated data science operations in challenging environments like ocean research vessels.
+This lecture discusses the challenges and solutions related to reproducibility in data science, particularly focusing on creating controlled computing environments.
+Challenges of Reproducibility
+•	Heterogeneity of computing platforms makes it difficult to reproduce results due to differences in operating systems, software versions, and hardware.
+•	Troubleshooting reproducibility issues can be frustrating for both the producer and the receiver of research results.
+Physical and Virtual Solutions
+•	Building physical computing boxes with pre-configured environments can simplify deployment and data collection in constrained settings, such as ships at sea.
+•	Virtual machines provide controlled environments that can be shared to improve reproducibility across different platforms.
+Containers as an Alternative
+•	Containers offer a more efficient and composable alternative to virtual machines by reducing redundancy while maintaining environment transferability.
+•	The lecture recommends exploring containers first nowadays for reproducibility needs due to their advantages over virtual machines.
+explain this lecture in detail
+This lecture discusses challenges and solutions related to reproducibility in data science, focusing on the use of controlled computing environments like physical boxes, virtual machines, and containers.
+Reproducibility Challenges in Diverse Environments
+•	Working with heterogeneous platforms creates difficulties in reproducing results because software may not compile or run as expected on different systems.
+•	Neither the producer nor the receiver of research results can be solely responsible for ensuring compatibility across all possible environments, leading to frustration and inefficiency.
+Physical Boxes as a Controlled Environment Solution
+•	Building a physical box with pre-configured software was easier, cheaper, and safer than trying to install and troubleshoot software on various ships with different administrative controls.
+•	This approach allowed real-time data collection and event detection in challenging network conditions, such as ships beyond regular communication limits.
+Virtual Machines and Containers for Reproducibility
+•	Virtual machines provide a controlled environment that can be shared to reproduce results reliably, similar to physical boxes but without hardware constraints.
+•	Containers are highlighted as a superior alternative to virtual machines because they reduce redundancy, improve transferability, and offer features like composability, making them a recommended first choice for reproducibility today.
+
+
+This lecture discusses the relationship between virtualization, cloud computing, and their roles in reproducibility and computing infrastructure evolution.
+Virtualization and Cloud Computing Relationship
+•	Virtualization and cloud computing are closely related but not the same; virtualization does not necessarily imply cloud computing.
+•	Passing virtual machines directly between users is becoming less practical without a shared execution environment, a challenge somewhat mitigated by containers due to their smaller size.
+The Shift from Physical Infrastructure to Cloud
+•	The lecture uses the analogy of an old factory generator, now a relic, to illustrate how physical infrastructure like server rooms may become obsolete.
+•	Maintaining physical servers is becoming less cost-effective and convenient, with cloud computing offering a more robust, secure, and scalable alternative.
+Historical Perspective on Cloud Computing
+•	The concept of computing as a public utility has been envisioned since 1961 by John McCarthy, the inventor of LISP.
+•	Cloud computing is now realizing this vision, transforming how computing resources are accessed and managed.
+This lecture highlights the ongoing transition from traditional physical computing infrastructure to cloud-based solutions, emphasizing the importance of cloud computing in modern reproducible research and data science workflows.
+
+
+This lecture explains the evolution and significance of cloud computing services, focusing on the transition from traditional software delivery to modern cloud-based platforms.
+Early Application Service Providers and SaaS
+•	Around 2000, the concept of application service providers emerged, where software was served over the internet rather than installed locally.
+•	Salesforce was a pioneer in this model, delivering customer relationship management software through the browser, reducing client-side IT support and simplifying updates for developers.
+The Rise of Browser-Based Applications
+•	Gmail demonstrated that fully featured desktop applications could run entirely in the browser, challenging the belief that browsers were only suitable for simple web apps.
+•	This shift led to widespread adoption of cloud-hosted applications like YouTube, MySpace, Google Docs, and Zoho Office, reducing reliance on traditional desktop software.
+Platform as a Service (PaaS) and Infrastructure as a Service (IaaS)
+•	Salesforce extended its model with force.com, providing a platform for building custom web applications as a service, marking early PaaS development.
+•	Amazon Web Services (AWS) introduced IaaS by offering raw computing resources, enabling users to rent infrastructure on demand.
+•	Amazon's background as a technology company and its margin-focused business model allowed it to succeed where traditional tech giants had not.
+Competition and Expansion of Cloud Services
+•	Google App Engine and other cloud platforms followed, creating a competitive landscape where major providers offer overlapping services.
+•	The lecture highlights that by 2009, cloud computing had become mainstream, with multiple providers offering comprehensive cloud solutions.
+Overall, the lecture traces the historical development of cloud computing from early application hosting to the sophisticated, scalable cloud platforms used today, emphasizing the benefits for developers and clients alike.
+Advancements in Cloud Platforms
+•	Gmail demonstrated that full-featured desktop applications could run entirely in the browser, challenging previous skepticism.
+•	Platforms like force.com enabled users to build their own web applications as a service, marking the beginning of platform as a service (PaaS).
+•	Amazon Web Services introduced infrastructure as a service (IaaS), providing raw computing resources on demand, leveraging Amazon's technology expertise and margin-based business model.
+Market Competition and Growth
+•	Google App Engine and other major companies entered the cloud services market, leading to multiple competing offerings across infrastructure and platform services.
+•	The cloud computing landscape has evolved rapidly since 2009, becoming a fundamental part of modern computing environments.
+
+
+This lecture discusses the relationship between cloud computing, virtualization, and reproducible research in data science. Here are the key points explained in detail:
+•	Virtualization as Code, Data, and Environment: Virtualization captures not just the code and data but also the entire environment needed to run the code. This includes libraries, dependencies, and configurations. Sharing just code or data alone is often insufficient for reproducibility because the environment affects how code runs.
+•	Importance of Sharing Environment: Many people focus on sharing code or data but overlook sharing the environment. Virtualization tools (like virtual machines or containers) allow capturing the exact environment used in an experiment, making it easier to reproduce results later.
+•	Post Hoc Environment Capture: It's often impractical to prepare every experiment for reproducibility from the start. Virtualization allows you to "look backwards" and capture the environment after the fact, selecting the relevant steps to package and share.
+•	Cloud Computing Extends Virtualization: Cloud computing adds scalable resources and services on top of virtualization. It provides on-demand access to computing power, storage, and specialized services (e.g., databases, GPUs) that are hard to replicate locally.
+•	Reproducibility Benefits of Cloud: By using the cloud, researchers can share not only code, data, and environment but also the infrastructure needed to run experiments. This includes clusters, servers, and other resources, ensuring others can reproduce experiments without needing identical local setups.
+•	Cloud Services and Scalability: Cloud platforms offer various services tailored to different data types and workloads, making it easier to manage complex experiments. They also provide security, reliability, and availability that are difficult to guarantee with personal or institutional infrastructure.
+In summary, virtualization captures the environment needed for reproducibility, and cloud computing provides the scalable infrastructure and services to run these virtualized environments reliably. Together, they support reproducible research in data science, especially for large-scale or complex experiments.
+This lecture provides an overview of cloud computing concepts, focusing on infrastructure, platform, and software services, and highlights the advantages of commercial cloud use in research.
+Cloud Service Models
+•	Infrastructure as a Service (IaaS) offers fundamental computing resources like virtual machines and storage, exemplified by Amazon EC2 and S3.
+•	Platform as a Service (PaaS) provides a higher-level environment for application development, with Windows Azure initially starting as PaaS but later incorporating IaaS.
+•	Software as a Service (SaaS) delivers ready-to-use software applications over the cloud, such as Microsoft Office 365.
+Growth and Industry Trends
+•	Cloud services have experienced exponential growth, with Amazon Web Services bandwidth and S3 object storage showing rapid increases.
+•	The cloud industry has evolved by offering more specialized, automated, and domain-specific services over the past decade.
+Advantages of Cloud Computing for Research
+•	Burst capacity allows researchers to access large-scale computing resources temporarily, making experiments more cost-effective and flexible.
+•	Reproducibility is enhanced by providing consistent computational environments and shared data access.
+•	Collaboration is simplified by enabling external access to cloud-based work environments without moving data or code.
+•	Centralized infrastructure reduces redundancy across different units or organizations, improving efficiency and resource sharing.
+This lecture discusses the challenges and considerations around reproducibility in data science experiments, emphasizing the balance between free experimentation and controlled environments.
+Challenges of Reproducibility in Data Science
+•	Data science experiments often occur outside managed environments, making reproducibility difficult.
+•	Free experimentation with quick scripts is valuable for creativity and resourcefulness, and overly strict controls may hinder this.
+Role of Virtual Machines and Containers
+•	Virtual machines and containers help capture the entire computational environment, including dependencies, to ensure reproducibility.
+•	They allow sharing of workflows with all necessary components, avoiding issues with external dependencies and configurations.
+Division of Responsibility in Reproducibility
+•	Unlike wet lab experiments, computational reproducibility requires users to have technical skills to replicate environments.
+•	The complexity of software, libraries, databases, and system configurations means that reproducibility depends on both the creator and the reproducer.
+•	Virtualization helps by providing a complete environment that reduces the burden on the reproducer to fill in gaps.
+This lecture discusses the challenges and solutions for reproducibility in data science experiments involving large datasets and complex computational environments.
+Challenges of Reproducibility with Big Data
+•	Downloading large datasets (e.g., hundreds of terabytes) to reproduce experiments is impractical.
+•	Sharing just code or a single virtual machine (VM) is insufficient when experiments depend on multiple resources and data sources.
+Infrastructure and Environment Considerations
+•	In commercial settings, shared infrastructure can simplify reproducibility by providing common environments.
+•	Across institutions, public cloud platforms become essential to provide access to data and computational resources.
+Example of Complex Reproducible Experiment
+•	An environmental forecasting system integrates sensor data, satellite images, and multiple models at different scales.
+•	The system uses a combination of file systems, databases, scripts, and legacy software to run coordinated simulations and produce reproducible results.
+•	Such experiments require multiple coordinated resources rather than a single VM to capture the full computational environment.
+his lecture discusses solutions for reproducible and collaborative data science environments using cloud computing.
+Infrastructure as Code and Automation
+•	Tools like Amazon CloudFormation and Chef enable launching and configuring coordinated virtual machines as a unit, automating infrastructure setup.
+•	Sharing these scripts allows others to replicate complex, heterogeneous architectures for experiments easily.
+Collaborative Development Environments
+•	Cloud platforms offer a "Google Docs" style shared environment for developers to collaborate on data science projects.
+•	Temporary shared virtual machines can be spun up quickly to allow cross-institutional collaboration without waiting for sysadmin account setups.
+Benefits for Reproducibility and Collaboration
+•	Shared environments reduce friction and speed up debugging by allowing collaborators to see and reproduce errors in the exact same setup.
+•	This approach supports reproducible research by providing consistent, accessible environments that can be torn down after use, applicable in academic and commercial settings.
+
+
+This lecture discusses the costs and cost-sharing aspects of reproducible data science, especially when dealing with large datasets and computational models.
+Costs and Responsibility in Reproducibility
+•	Hosting code is relatively inexpensive and typically managed by the code provider.
+•	Hosting data is usually the responsibility of the data owner, which can be costly for large datasets, but cloud providers like Amazon offer models where data consumers pay for data egress.
+Cloud Computing and Cost Allocation
+•	Executing code costs are borne by the user running the computations in the cloud, allowing clear cost allocation.
+•	Cloud environments enable better cost management compared to internal company resources, where budget ownership can limit collaboration.
+Economies of Scale in Large Data Centers
+•	Large data centers achieve significant cost savings in network, storage, and administration compared to smaller setups.
+•	These economies of scale, driven by automation and size, allow cloud providers to offer cheaper services than many smaller server rooms or clusters.
+This lecture discusses the challenges of provisioning computing resources to handle varying workloads and the advantages of cloud computing in addressing these challenges.
+Provisioning for Peak Load
+•	Organizations often need to provision computing resources to handle their peak load, such as end-of-month payroll processing or spiky analytics workloads.
+•	Provisioning for peak load means buying enough machines to support the highest demand, but this leads to underutilization during off-peak times when resources remain idle.
+Under-Provisioning and Its Effects
+•	More realistically, organizations may under-provision resources, accepting that demand will sometimes exceed capacity.
+•	Users adapt to this by adjusting their workloads or expectations, such as delaying certain jobs or avoiding tasks that would overload the system.
+•	This can lead to inefficiencies and poor user experience, especially in customer-facing applications where performance issues may drive customers away.
+Role of Centralization and Cloud Computing
+•	Extreme centralization of resources can help mitigate under-provisioning by pooling resources to better handle variable demand.
+•	Commercial cloud services offer the illusion of nearly infinite resources, allowing organizations to scale dynamically and avoid the pitfalls of both over- and under-provisioning.
+•	This flexibility supports more efficient resource use and better user experiences during peak demand periods.
+This lecture explains the concept of elasticity in cloud computing and its economic advantages, particularly in the context of data science workloads.
+Elasticity and Demand Matching
+•	Elasticity allows cloud resources to scale up or down dynamically to match unpredictable demand, avoiding underprovisioning or overprovisioning.
+•	The example of Animoto illustrates this: their usage jumped from 40 to 5,000 instances rapidly due to a viral Facebook app, then scaled back down after the peak.
+Repeatable Demand Spikes
+•	Elasticity is not only for one-time spikes but also for predictable, cyclical demand patterns.
+•	The finance sector example shows how compute instances fluctuate between trading hours and nights/weekends, scaling down to save costs when demand is low.
+Cost Advantages of Cloud Elasticity
+•	Using cloud elasticity helps optimize costs by aligning capacity with demand, avoiding paying for idle resources.
+•	Competition among major cloud providers (Amazon, Microsoft, Google) has driven prices down significantly over recent years.
+Price Trends in Cloud Computing
+•	Prices for compute and memory resources have dropped dramatically, sometimes by factors of 3 to 5 within a few years.
+•	Storage costs have also decreased sharply, making it difficult for organizations to compete with cloud providers on raw economics even with simplified setups.
+Overall, the lecture emphasizes that cloud computing's elasticity and economies of scale provide powerful cost and operational benefits for data science and other workloads with variable demand patterns.
+This lecture discusses the economics and efficiency of data center operations, particularly focusing on the cost implications of idle machines and the advantages of cloud providers like Amazon.
+Cost Structure of Data Centers
+•	The majority of data center costs come from purchasing servers, not just power and cooling.
+•	Idle machines represent a significant sunk cost because they require infrastructure and maintenance without doing useful work.
+Challenges of Power-Aware Computing
+•	Traditional green computing efforts aim to save power by turning off idle machines.
+•	However, turning off machines does not recover the large capital costs already invested in the hardware and infrastructure.
+Advantages of Cloud Providers like Amazon
+•	Amazon can keep machines running by finding additional work through mechanisms like spot instances, offering compute resources at lower prices.
+•	This flexibility allows Amazon to maximize utilization and reduce costs more effectively than individual data centers.
+•	Across providers, there have been significant reductions in compute, bandwidth, database, and storage costs over recent years.
+
+
+This lecture discusses the challenges and solutions related to handling large datasets in data-intensive experiments, emphasizing reproducibility and efficient computation.
+Challenges of Large Data Movement
+•	Transferring large datasets (terabytes or petabytes) over the internet is impractical and time-consuming.
+•	Moving data to computation is less feasible; instead, computation should be pushed to where the data resides.
+Reproducibility and Cloud Computing
+•	Reproducible research requires data to be accessible in a shared, stable environment, typically cloud providers.
+•	Cloud platforms facilitate sharing and reproducibility but raise concerns about vendor lock-in and data transfer between providers.
+Role of Databases and Queries
+•	Traditional reproducibility focuses on sharing scripts and code, often neglecting large data handling.
+•	Using databases and SQL queries can simplify exploratory data analysis and reduce complexity compared to managing large codebases and file parsing.
+•	Databases enable more straightforward, ad hoc querying, which is more accessible than rerunning complex scripts, especially for scientists with limited programming experience.
+This lecture discusses the challenges and solutions related to reproducibility in data science research, focusing on the role of virtual machines (VMs), containers, and cloud computing.
+Reproducibility Challenges and Perspectives
+•	Titus Brown argues that simply sharing virtual machines or code is insufficient for reproducibility; transparency requires detailed documentation on how to construct and modify the environment to truly reproduce and build upon results.
+•	True reproducibility involves independent replication of experiments in different labs and conditions, not just rerunning the same setup, to ensure results are robust and generalizable.
+Virtual Machines, Containers, and Their Limitations
+•	The current status quo in reproducibility is poor, with many researchers not sharing code or data, which is a significant problem in data science.
+•	Virtual machines can be large and cumbersome, making it difficult to combine or modify experiments, but containers are emerging as a solution to these issues by providing more lightweight and flexible environments.
+Cloud Computing as a Platform for Reproducible Research
+•	Cloud computing offers a comprehensive platform that supports reproducibility by providing access to data, code, environments, and the computational platform needed to run experiments at any scale.
+•	Cloud services enable sharing, saving, and citing digital artifacts like VMs, containers, and scripts, which serve as executable provenance for experiments, making it easier to recreate and verify research.
+•	For data-intensive experiments, cloud platforms are often the only feasible option due to the challenges of moving large datasets, ensuring that reproducibility can be maintained even with massive data and complex computational needs.
+
+
+In this assignment, you will use Elastic MapReduce and the Pig language to perform graph analysis over a moderately large dataset, about 600GB.  
+
+The primary objectives are to gain experience handling large datasets and to gain experience using cloud computing.  A secondary objective is for you to consider the reproducibility benefits to working in the cloud:  By sharing the code and hosting the data in the cloud, you could allow anyone to perform the exact same analysis using the exact same infrastructure, without compromising your systems' security or otherwise taking additional steps.
+
+Amazon has generously offered free credits to students in this course with which to complete this assignment.  To participate in this program, you must give Coursera permission to share your email address with Amazon so that they can verify your participation in the course.  To give this permission, you will need to complete the 
+AWS Credit Opt-in Consent Form
+.
+
+Please see the full assignment instructions in the course github repository
+
+
+How to submit
+When you're ready to submit, you can upload files for each part of the assignment on the "My submissions" tab.
+
+
+
+
+
+
+
+### **We cannot reimburse you for any charges**
+
+### **Terminating an AWS cluster**
+
+When you are done running Pig scripts, make sure to  **ALSO**  terminate your job flow. This is a step that you need to do  **in addition to ** stopping pig and Hadoop (if necessary).
+
+1. 1.Go to the  [Management Console.](https://console.aws.amazon.com/elasticmapreduce/home)
+2. 2.Select the job in the list.
+3. 3.Click the Terminate button (you may also need to turn off Termination protection).
+4. 4.Wait for a while (may take minutes) and recheck until the job state becomes TERMINATED.
+
+### **If you fail to terminate your job and only close the browser, or log off AWS, your AWS will continue to run, and AWS will continue to charge your credit card: for hours, days, and weeks. Make sure you don't leave the console until you have confirmation that the job is terminated.**
+
+## **Notes**
+
+This assignment will be very difficult from Windows; the instructions assume you have access to a Linux command line.
+
+The quiz should cost no more than 5-10 dollars if you only use small aws instances
+
+## **Problem 0: Setup your Pig Cluster**
+
+1. Follow  [these instructions](https://github.com/uwescience/datasci_course_materials/blob/master/assignment4/awsinstructions.md) to setup the cluster. NOTE: It will take you a good  **60 minutes**  to go through all these instructions without even trying to run example.pig at the end. But they are worth it. You are learning how to use the Amazon cloud, which is by far the most popular cloud platform today. At the end, the instructions will refer to _example.pig_. This is the name of the sample program that we will run in the next step.
+2. You will find example.pig in the  [course materials repo](https://github.com/uwescience/datasci_course_materials). example.pig is a Pig Latin script that loads and parses the billion triple dataset that we will use in this assignment into triples: (subject, predicate, object). Then it groups the triples by their object attribute and sorts them in descending order based on the count of tuple in each group.
+3. Follow the README.txt: it provides more information on how to run the sample program called example.pig.
+4. There is nothing to turn in for Problem 0
+
+## **Useful Links**
+
+[Pig Latin reference](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html)
+
+[Counting rows in an alias](http://stackoverflow.com/questions/9900761/pig-how-to-count-a-number-of-rows-in-alias)
+
+## **Quiz Description**
+
+n this assignment, we will perform some basic analysis over a relatively large social network graph derived from the billion triple challenge associated with the Semantic Web. The dataset is represented using the Resource Description Framework (RDF), where each record represents one edge in the graph.
+
+RDF data is represented as a set of triples of the form:
+
+   ```subject  predicate  object  [context]```
+
+The [context] is not part of the triple, but is sometimes added to tell where the data is coming from. For example, file btc-2010-chunk-200 contains the two "triples" (they are actually "quads" because they have the context too):
+
+```
+<http://www.last.fm/user/ForgottenSound> <http://xmlns.com/foaf/0.1/nick> "ForgottenSound" <http://rdf.opiumfield.com/lastfm/friends/life-exe> .
+<http://dblp.l3s.de/d2r/resource/publications/journals/cg/WestermannH96> <http://xmlns.com/foaf/0.1/maker> <http://dblp.l3s.de/d2r/resource/authors/Birgit\_Westermann> <http://dblp.l3s.de/d2r/data/publications/journals/cg/WestermannH96> .
+```
+
+The first says that Webpage <http://www.last.fm/user/ForgottenSound> has the nickname "ForgottenSound"; the second describes the maker of another webpage. foaf stands for _Friend of a Friend._ Confused ? You don't need to know what they mean; some of the many triples refer to music, http://dbtune.org, others refer to company relationships, etc. For our purpose, these triples are just a large collection of triples. There were 317 2GB files in the  [billion triple dataset](http://km.aifb.kit.edu/projects/btc-2010/) when we downloaded it. We uploaded them to Amazon's Web Services in S3: there were some errors, and only 251 uploaded correctly, for a total of about 550 GB of data.
+
+This graph is similar in size to the  [web graph](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.33.44&rep=rep1&type=pdf). As part of this assignment, we will compute the out-degree of each node in the graph. The out-degree of a node is the number of edges coming out of the node. This is an important property. If a graph is random, the out-degree of nodes will follow an exponential distribution (i.e., the number of nodes with degree d should be exp(- c\*d) for some constant c). We will write the script in Problem 2, where we will run it on a small data sample. We will run the script on the big graph in Problem 4.  We will find the distribution of node out-degrees to follow a power law (1/d^k for some constant k and it will look roughly like a straight-line on a graph with logarithmic scales on both the x and y axes) instead of an exponential distribution. If you look at Figures 2 and 3 in [this paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.33.44&rep=rep1&type=pdf), you will find that the degrees of web pages on the web, in general, follow a similar power law distribution. This is very interesting because it means that the Web and the semantic Web cannot be modeled as random graphs. They need a different theoretical model.
+
+In Problem 3, we will look for paths of length 2 in a sub-graph of our big graph. This is a simple version of more complex algorithms that try to measure the diameter of a graph or try to extract other related properties. We will do all this on a very real 0.5TB graph! How cool will that look on your resume: "Analyzed properties of a 0.5TB (a billion vertices) graph using Pig/Hadoop".
+
+You will access the following datasets in S3, throught pig (using the LOAD command -- see example.pig)
+
+```s3n://uw-cse-344-oregon.aws.amazon.com/cse344-test-file``` -- 250KB. This is used in example.pig. Always use this file for debugging your scripts first!
+
+```s3n://uw-cse-344-oregon.aws.amazon.com/btc-2010-chunk-000``` -- 2GB. You will use this dataset in questions 1, 2, 3..
+
+s3n://uw-cse-344-oregon.aws.amazon.com -- 0.5TB. This directory contains 251 files btc-2010-chunk-000 to btc-2010-chunk-317 (since only 251 of the original 318 files uploaded correctly). You will use this in problem 4.
+
+It is not necessary for the assignment, but if you want to inspect the files directly, you can access them over the Internet using urls of the following form (Note that accessing the 0.5TB file in this way is not recommended!):
+
+[http://uw-cse-344-oregon.aws.amazon.com.s3.amazonaws.com/btc-2010-chunk-000](http://uw-cse-344-oregon.aws.amazon.com.s3.amazonaws.com/btc-2010-chunk-000)
+
+[http://uw-cse-344-oregon.aws.amazon.com.s3.amazonaws.com/cse344-test-file](http://uw-cse-344-oregon.aws.amazon.com.s3.amazonaws.com/cse344-test-file)
+
+## **Problem 1: Getting started with Pig on chunk-000**
+
+Modify example.pig to use the file uw-cse-344-oregon.aws.amazon.com/btc-2010-chunk-000 instead of uw-cse-344-oregon.aws.amazon.com/cse344-test-file. Run on an AWS cluster with  **10 small nodes**. (also see hints below).
+
+**1.1**  How many MapReduce jobs are generated by example.pig?
+
+**1.2**  How many reduce tasks are within the first MapReduce job? How many reduce tasks are within later MapReduce jobs?
+
+**1.3**  How long does each job take? How long does the entire script take?
+
+**1.4**  What is the schema of the tuples after each of the following commands in example.pig?
+
+- After the command ntriples = ...
+- After the command objects = ...
+- After the command count\_by\_object = ...
+
+**Hint 1** :  [Use the job tracker](https://class.coursera.org/datasci-001/wiki/view?page=awssetup) to see the number of map and reduce tasks for your MapReduce jobs.
+
+**Hint 2:**  To see the schema for intermediate results, you can use Pig's interactive command line client grunt, which you can launch by running Pig without specifying an input script on the command line. When using grunt, a command that you may want to know about is  [describe](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html#DESCRIBE) . To see a list of other commands, type help.
+
+**What you need to turn in:**
+How many records are there in count\_by\_object? DON'T FORGET TO SHUTDOWN YOUR INSTANCES!
+
+## **Problem 2A: Compute a Histogram on cse344-test-file**
+
+**Using the 'cse344-test-file' file** , write a Pig script that groups tuples by the subject column, and creates/stores histogram data showing the distribution of counts per subject, then generate a scatter-plot of this histogram. The histogram consists of:
+
+- The x-axis is the counts associated with the subjects, and
+- The y-axis is the total number of subjects associated with each particular count.
+
+So, for each point (x,y) that we generate, we mean to say that y subjects each had x tuples associated with them after we group by subject.
+
+A few comments to help you get started:
+
+- We expect that your script will (1) group the input data by subject and count the tuples associated with each subject then (2) group the results by these intermediate counts (x-axis values) and compute the final counts (y-axis values).
+- To get more familiar with the Pig Latin commands, we suggest that you also take a look at the  [Pig Latin Reference](http://pig.apache.org/docs/r0.7.0/piglatin_ref2.html).
+
+**DEBUGGING**:
+
+- Since you are using the small test file in this question, you can run a small,  **1-node cluster**.
+- In this question, we are debugging the script. The output of this question is thus not going to be terribly interesting. In fact, your scatterplot should only have two points: (1,1) and (3,333).
+- To debug a Pig Latin script, try to run Pig as follows:
+
+  ```pig -x local```
+
+Run all commands as you normally would, except for store. You need to store your results locally:
+
+store my\_final\_output into '/tmp/finaloutput' using PigStorag()
+
+- Once you are done debugging in local mode, try to run your script by issuing real MapReduce jobs. That is run with "pig" instead of "pig -x local" (remember to change the store command).
+
+**What you need to turn in:**
+How many (x, y) points are generated in the histogram? DON'T FORGET TO SHUTDOWN YOUR INSTANCES!
+
+## **Problem 2B: Compute a Histogram on chunk-000**
+
+Now run your script from Problem 2A on 'btc-2010-chunk-000' file. Please use a  **5-node cluster**  of small instances.
+
+Note: this script took about 21 minutes with 5 nodes.
+
+**What you need to turn in:**
+How many (x, y) points are generated in the histogram? DON'T FORGET TO SHUTDOWN YOUR INSTANCES!
+
+## **Problem 3: Compute a Join on chunk-000**
+
+In this problem we will consider the subgraph consisting of triples whose subject matches rdfabout.com: for that, filter on subject matches '.\*rdfabout\\.com.\*'. Find all chains of lengths 2 in this subgraph. More precisely, return all sextuples (subject, predicate, object, subject2, predicate2, object2) where object=subject2.
+
+Note: Newer versions of Pig will automatically drop the duplicate column in the join output.In that case, you do NOT need to return the sixth column.
+
+Suggestions on how to proceed:
+
+- First filter the data so you only have tuples whose subject matches 'rdfabout.com'.
+- Make another copy of the filtered collection (it's best to re-label the subject, predicate, and objects, for example to subject2, predicate2, object2).
+- Now join the two copies:
+  - the first copy of the 'rdfabout.com' collection should match on object.
+  - the second copy of the 'rdfabout.com' collection should match on subject2.
+- Remove duplicate tuples from the result of the join
+
+As above, first debug your script for this problem using the test file. Once your script is debugged, then run it on the bigger file 'btc-2010-chunk-000'. While debugging on the test file, make the following two changes:
+
+1) Use the following filter
+
+subject matches '.\*business.\*'
+
+2) Change the join predicate to be subject=subject2
+
+Otherwise, you will not get any results.
+
+Note: this script took about 18 minutes with 10 small nodes.
+
+**What you need to turn in:**
+How many records are generated by the join for the cse-344-test-file dataset? For the btc-2010-chunk-000 dataset? DON'T FORGET TO SHUTDOWN YOUR INSTANCES!
+
+
+## **Problem 4 : Compute a Histogram on the Entire Dataset**
+
+Compute the histogram in Problem 2 on the  **entire 0.5TB dataset**. Use as many nodes as you like up to 19 small nodes.
+
+You need to modify the load instruction to:
+
+```raw = LOAD 's3n://uw-cse-344-oregon.aws.amazon.com/btc-2010-chunk-\*' USING TextLoader as (line:chararray);```
+
+Note: this query will take more than  **4 hours to run**. Plan accordingly, and monitor carefully: if anything looks wrong, abort, fix, restart.
+
+When you are done, appreciate how _relatively_ quick and easy it was to analyze a 0.5TB graph!
+
+**What you need to turn in:**
+How many (x, y) points are generated in the histogram? DON'T FORGET TO SHUTDOWN YOUR INSTANCES!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Crime Analytics: Visualization of Incident Reports
+In this assignment, I will analyze criminal incident data from Seattle or San Francisco to visualize patterns and, if desired, contrast and compare patterns across the two cities.
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+%matplotlib inline  
+sanfran_db = pd.read_csv('sanfrancisco_incidents_summer_2014.csv',parse_dates = ['Date'])
+#seattle_db = pd.read_csv('seattle_incidents_summer_2014.csv')
+sanfran_db.shape
+(28993, 13)
+sanfran_db.columns
+Index(['IncidntNum', 'Category', 'Descript', 'DayOfWeek', 'Date', 'Time',
+       'PdDistrict', 'Resolution', 'Address', 'X', 'Y', 'Location', 'PdId'],
+      dtype='object')
+seattle_db.shape
+(32779, 19)
+seattle_db.columns
+Index(['RMS CDW ID', 'General Offense Number', 'Offense Code',
+       'Offense Code Extension', 'Offense Type', 'Summary Offense Code',
+       'Summarized Offense Description', 'Date Reported',
+       'Occurred Date or Date Range Start', 'Occurred Date Range End',
+       'Hundred Block Location', 'District/Sector', 'Zone/Beat',
+       'Census Tract 2000', 'Longitude', 'Latitude', 'Location', 'Month',
+       'Year'],
+      dtype='object')
+sanfran_db.head(5)
+IncidntNum	Category	Descript	DayOfWeek	Date	Time	PdDistrict	Resolution	Address	X	Y	Location	PdId
+0	140734311	ARSON	ARSON OF A VEHICLE	Sunday	08/31/2014	23:50	BAYVIEW	NONE	LOOMIS ST / INDUSTRIAL ST	-122.405647	37.738322	(37.7383221869053, -122.405646994567)	14073431126031
+1	140736317	NON-CRIMINAL	LOST PROPERTY	Sunday	08/31/2014	23:45	MISSION	NONE	400 Block of CASTRO ST	-122.435012	37.761768	(37.7617677182954, -122.435012093789)	14073631771000
+2	146177923	LARCENY/THEFT	GRAND THEFT FROM LOCKED AUTO	Sunday	08/31/2014	23:30	SOUTHERN	NONE	1000 Block of MISSION ST	-122.409795	37.780036	(37.7800356268394, -122.409795194505)	14617792306244
+3	146177531	LARCENY/THEFT	GRAND THEFT FROM LOCKED AUTO	Sunday	08/31/2014	23:30	RICHMOND	NONE	FULTON ST / 26TH AV	-122.485263	37.772518	(37.7725176473142, -122.485262988324)	14617753106244
+4	140734220	NON-CRIMINAL	FOUND PROPERTY	Sunday	08/31/2014	23:23	RICHMOND	NONE	800 Block of LA PLAYA ST	-122.509895	37.772313	(37.7723131976814, -122.509895418239)	14073422072000
+seattle_db.head(5)
+RMS CDW ID	General Offense Number	Offense Code	Offense Code Extension	Offense Type	Summary Offense Code	Summarized Offense Description	Date Reported	Occurred Date or Date Range Start	Occurred Date Range End	Hundred Block Location	District/Sector	Zone/Beat	Census Tract 2000	Longitude	Latitude	Location	Month	Year
+0	483839	2015218538	2202	0	BURGLARY-FORCE-RES	2200	BURGLARY	06/28/2015 10:31:00 AM	06/28/2014 10:31:00 AM	06/28/2015 10:31:00 AM	6XX BLOCK OF NW 74 ST	J	J2	2900.3013	-122.364672	47.682524	(47.68252427, -122.364671996)	6	2014
+1	481252	2015213067	2610	0	FRAUD-IDENTITY THEFT	2600	FRAUD	06/24/2015 11:09:00 AM	06/01/2014 12:00:00 AM	06/24/2015 11:09:00 AM	23XX BLOCK OF 43 AV E	C	C2	6300.1004	-122.277080	47.639901	(47.639900761, -122.277080248)	6	2014
+2	481375	2015210301	2316	0	THEFT-MAIL	2300	MAIL THEFT	06/22/2015 09:22:00 AM	08/31/2014 09:00:00 AM	NaN	81XX BLOCK OF 11 AV SW	F	F3	11300.5013	-122.349312	47.529232	(47.529232299, -122.349312181)	8	2014
+3	481690	2015209327	2599	0	COUNTERFEIT	2500	COUNTERFEIT	06/21/2015 03:52:00 PM	06/20/2014 01:38:00 PM	NaN	6XX BLOCK OF PINE ST	M	M2	8200.1002	-122.334818	47.612368	(47.612368448, -122.334817763)	6	2014
+4	478198	2015207880	2399	3	THEFT-OTH	2300	OTHER PROPERTY	06/20/2015 11:59:00 AM	06/01/2014 11:59:00 AM	11/01/2014 12:00:00 PM	77XX BLOCK OF SUNNYSIDE AV N	J	J3	2700.2015	-122.329379	47.685960	(47.685959879, -122.329378505)	6	2014
+seattle_db.columns = ['RMSID', 'OffenseNumber', 'OffenseCode',
+       'Extension', 'OffenseType', 'SummaryCode',
+       'OffenseDescription', 'DateReported',
+       'OccurredDateStart', 'OccurredDateEnd',
+       'BlockLocation', 'District', 'Zone',
+       'Census2000', 'Longitude', 'Latitude', 'Location', 'Month',
+       'Year']
+sanfran_missing_count = {}
+def count_null(df):
+    missing_count = {}
+    for col in df.columns:
+        missing_count[col]=len(df[df[col].isnull()])
+    return missing_count
+
+count_null(seattle_db)
+count_null(sanfran_db)
+{'RMSID': 0, 'OffenseNumber': 0, 'OffenseCode': 0, 'Extension': 0, 'OffenseType': 0, 'SummaryCode': 0, 'OffenseDescription': 0, 'DateReported': 0, 'OccurredDateStart': 0, 'OccurredDateEnd': 16280, 'BlockLocation': 0, 'District': 57, 'Zone': 56, 'Census2000': 134, 'Longitude': 0, 'Latitude': 0, 'Location': 0, 'Month': 0, 'Year': 0}
+{'IncidntNum': 0, 'Category': 0, 'Descript': 0, 'DayOfWeek': 0, 'Date': 0, 'Time': 0, 'PdDistrict': 0, 'Resolution': 0, 'Address': 0, 'X': 0, 'Y': 0, 'Location': 0, 'PdId': 0}
+# the date and time of incident are in two separate columns
+# combining them into a date_time column
+sanfran_db['date_time'] = pd.to_datetime(sanfran_db['Date'] + ' ' + sanfran_db['Time'])
+date_idx = pd.DatetimeIndex(sanfran_db['date_time'])
+sanfran_db['incident_date'] = date_idx.date.astype('datetime64')
+sanfran_db['incident_hour'] = date_idx.hour
+sanfran_db['incident_year'] = date_idx.year
+sanfran_db['incident_month'] = date_idx.month
+sanfran_db['incident_weekday'] = date_idx.weekday
+
+by_year = sanfran_db.pivot_table('IncidntNum', aggfunc='count',
+                            index='incident_year',
+                            columns='incident_month')
+by_year
+incident_month	6	7	8
+incident_year			
+2014	9114	9671	10208
+seattle_db['date_time'] = seattle_db['OccurredDateStart']
+date_idx = pd.DatetimeIndex(seattle_db['date_time'])
+seattle_db['incident_date'] = date_idx.date.astype('datetime64')
+seattle_db['incident_hour'] = date_idx.hour
+seattle_db['incident_year'] = date_idx.year
+seattle_db['incident_month'] = date_idx.month
+seattle_db['incident_weekday'] = date_idx.weekday
+
+by_year2 = seattle_db.pivot_table('OffenseNumber', aggfunc='count',
+                            index='incident_year',
+                            columns='incident_month')
+by_year2
+incident_month	6	7	8
+incident_year			
+2014	11125	11154	10500
+Crime rate and frequency
+crime_incident = sanfran_db['Category'].value_counts()
+
+#plot the bar chart 
+y_pos = np.arange(len(crime_incident[0:14].keys()))
+plt.figure(figsize=(10,8))
+plt.barh(y_pos, crime_incident[0:14].get_values(),align='center',alpha=0.4,color = 'orange')
+plt.yticks(y_axis, map(lambda x: x.title(), crime_incident[0:14].keys()), fontsize= 14)
+plt.xlabel('Number of occurences', fontsize = 14)
+plt.title('San Franciso Crimes', fontsize =28)
+plt.ticklabel_format(style='sci', axis='x', scilimits=(0,0))
+
+print('San Franciso Crimes Table \n')
+print('Category\t\tNumber of Occurances')
+print(crime_incident)
+San Franciso Crimes Table 
+
+Category		Number of Occurances
+LARCENY/THEFT                  9466
+OTHER OFFENSES                 3567
+NON-CRIMINAL                   3023
+ASSAULT                        2882
+VEHICLE THEFT                  1966
+WARRANTS                       1782
+DRUG/NARCOTIC                  1345
+SUSPICIOUS OCC                 1300
+MISSING PERSON                 1266
+SECONDARY CODES                 442
+WEAPON LAWS                     354
+ROBBERY                         308
+TRESPASS                        281
+FRAUD                           242
+DRUNKENNESS                     147
+KIDNAPPING                      117
+PROSTITUTION                    112
+DRIVING UNDER THE INFLUENCE     100
+ARSON                            63
+RUNAWAY                          61
+LIQUOR LAWS                      42
+DISORDERLY CONDUCT               31
+FORGERY/COUNTERFEITING           18
+VANDALISM                        17
+SUICIDE                          14
+FAMILY OFFENSES                  10
+EMBEZZLEMENT                     10
+STOLEN PROPERTY                   8
+EXTORTION                         7
+BURGLARY                          6
+LOITERING                         3
+BRIBERY                           1
+PORNOGRAPHY/OBSCENE MAT           1
+GAMBLING                          1
+Name: Category, dtype: int64
+
+Crime by Hours
+import pylab
+import numpy as np
+
+pylab.rcParams['figure.figsize'] = (14.0, 8.0)
+
+sanfran_db.set_index(sanfran_db["Date"],inplace=True)
+
+sanfran_db['DayOfWeek'] = sanfran_db.index.dayofweek
+sanfran_db['Time'] =pd.to_datetime(sanfran_db['Time'])
+sanfran_db['Hour'] = sanfran_db.Time.dt.hour
+sanfran_db['Month'] = sanfran_db.index.month
+sanfran_db['Year'] = sanfran_db.index.year
+sanfran_db['DayOfMonth'] = sanfran_db.index.day
+
+# #choose to plot the top 5 crimes
+larceny = sanfran_db[sanfran_db['Category'] == "LARCENY/THEFT"]
+assault = sanfran_db[sanfran_db['Category'] == "ASSAULT"]
+drug = sanfran_db[sanfran_db['Category'] == "DRUG/NARCOTIC"]
+vehicle = sanfran_db[sanfran_db['Category'] == "VEHICLE THEFT"]
+vandalism = sanfran_db[sanfran_db['Category'] == "VANDALISM"]
+burglary = sanfran_db[sanfran_db['Category'] == "BURGLARY"]
+
+with plt.style.context('fivethirtyeight'):
+    ax1 = plt.subplot2grid((3,3), (0,0), colspan=3)
+    ax1.plot(sanfran_db.groupby('Hour').size(), 'ro-')
+    ax1.set_title ('All crimes')
+    start, end = ax1.get_xlim()
+    ax1.xaxis.set_ticks(np.arange(start, end, 1))
+    
+    ax2 = plt.subplot2grid((3,3), (1, 0))
+    ax2.plot(larceny.groupby('Hour').size(), 'o-')
+    ax2.set_title ('Larceny/Theft')
+    
+    ax3 = plt.subplot2grid((3,3), (1, 1))
+    ax3.plot(assault.groupby('Hour').size(), 'o-')
+    ax3.set_title ('Assault')
+    
+    ax4 = plt.subplot2grid((3,3), (1, 2))
+    ax4.plot(drug.groupby('Hour').size(), 'o-')
+    ax4.set_title ('Drug/Narcotic')
+    
+    ax5 = plt.subplot2grid((3,3), (2, 0))
+    ax5.plot(vehicle.groupby('Hour').size(), 'o-')
+    ax5.set_title ('Vehicle')
+    
+    ax6 = plt.subplot2grid((3,3), (2, 1))
+    ax6.plot(vandalism.groupby('Hour').size(), 'o-')
+    ax6.set_title ('Vandalism')
+    
+    ax7 = plt.subplot2grid((3,3), (2, 2))
+    ax7.plot(burglary.groupby('Hour').size(), 'o-')
+    ax7.set_title ('Burglary')
+  
+    pylab.gcf().text(0.5, 1.03, 
+                    'San Franciso Crime Occurence by Hour',
+                     horizontalalignment='center',
+                     verticalalignment='top', 
+                     fontsize = 28)
+    
+plt.tight_layout(2)
+# #plt.show()
+
+Crime by day of week
+ 
+array([1, 3, 1, 1])
+pylab.rcParams['figure.figsize'] = (16.0, 12.0)
+
+plt.style.use('ggplot')
+
+daysOfWeekIdx = sanfran_db.groupby('DayOfWeek').size().keys()
+daysOfWeekLit = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+occursByWeek = sanfran_db.groupby('DayOfWeek').size().get_values()
+
+# Linear plot for all crimes
+ax1 = plt.subplot2grid((3,3), (0,0), colspan=3)
+ax1.plot(daysOfWeekIdx, occursByWeek, 'ro-', linewidth=2)
+ax1.set_xticklabels(daysOfWeekLit)
+ax1.set_title ('All Crimes', fontsize=20)
+# ensure that ticks are only at the bottom and left parts of the plot
+ax1.get_xaxis().tick_bottom()
+ax1.get_yaxis().tick_left()
+
+# Bar plot
+y = np.empty([6,7])
+h = [None]*6
+width = 0.1
+
+ax2 = plt.subplot2grid((3,3), (1,0), colspan=3)
+
+#
+y[0] = larceny.groupby('DayOfWeek').size().get_values()
+y[1] = assault.groupby('DayOfWeek').size().get_values()
+y[2] = drug.groupby('DayOfWeek').size().get_values()
+y[3] = vehicle.groupby('DayOfWeek').size().get_values()
+#y[4] = vandalism.groupby('DayOfWeek').size().get_values()
+#y[5] = burglary.groupby('DayOfWeek').size().get_values()
+
+color_sequence = ['#1f77b4', '#ff7f0e', '#2ca02c','#d62728', '#9467bd', '#8c564b']
+
+for i in range(0,6):
+    h[i] = ax2.bar(daysOfWeekIdx + i*width, y[i], width, color=color_sequence[i], alpha = 0.7)
+
+ax2.set_xticks(daysOfWeekIdx + 3*width)
+ax2.set_xticklabels(daysOfWeekLit)
+# ensure that ticks are only at the bottom and left parts of the plot
+ax2.get_xaxis().tick_bottom()
+ax2.get_yaxis().tick_left()
+
+ax2.legend((item[0] for item in h), 
+           ('Larceny', 'Assault', 'Drug', 'Vehicle', 'Vandalism', 'Burglary'), 
+           bbox_to_anchor=(0.88, 1), loc=2, borderaxespad=0., frameon=False)
+
+pylab.gcf().text(0.5, 1.00, 
+            'San Franciso Crime Occurence by Day Of Week',
+            horizontalalignment='center',
+            verticalalignment='top', 
+             fontsize = 28)
+<matplotlib.text.Text at 0x11a3db8d0>
+
+Crime by Month
+burglary['Month'].unique()
+array([8, 6])
+pylab.rcParams['figure.figsize'] = (16.0, 8.0)
+
+monthsIdx = sanfran_db.groupby('Month').size().keys() - 1
+monthsLit = ['June', 'July','August']
+occursByMonth = sanfran_db.groupby('Month').size().get_values()
+
+# Linear plot for all crimes
+ax1 = plt.subplot2grid((3,3), (0,0), colspan=3)
+ax1.plot(monthsIdx, occursByMonth, 'ro-', linewidth=2)
+ax1.set_xticklabels(monthsLit)
+ax1.set_title ('All Crimes', fontsize=20)
+start, end = ax1.get_xlim()
+ax1.xaxis.set_ticks(np.arange(start, end, 1))
+
+# ensure that ticks are only at the bottom and left parts of the plot
+ax1.get_xaxis().tick_bottom()
+ax1.get_yaxis().tick_left()
+
+# Linear normalized plot for 6 top crimes 
+ax2 = plt.subplot2grid((3,3), (1,0), colspan=3, rowspan=2)
+
+y = np.empty([6,3])
+y[0] = larceny.groupby('Month').size().get_values()
+y[1] = assault.groupby('Month').size().get_values()
+y[2] = drug.groupby('Month').size().get_values()
+y[3] = vehicle.groupby('Month').size().get_values()
+y[4] = vandalism.groupby('Month').size().get_values()
+#y[5] = burglary.groupby('Month').size().get_values()
+
+crimes = ['Larceny/theft', 'Assault', 'Drug', 'Vehicle', 'Vandalism', 'Burglary']
+color_sequence = ['#1f77b4', '#ff7f0e', '#2ca02c','#d62728', '#9467bd', '#8c564b']
+
+for i in range(0,6):
+    y[i]= (y[i]-min(y[i]))/(max(y[i])-min(y[i]))  # normalization
+    h[i] = ax2.plot(monthsIdx, y[i],'o-', color=color_sequence[i], lw=2)
+
+ax2.set_ylabel("Crime occurences by month, normalized")
+
+ax2.xaxis.set_ticks(np.arange(start, end+1, 1))
+ax2.set_xticklabels(monthsLit)
+
+ax2.legend((item[0] for item in h), 
+           crimes, 
+           bbox_to_anchor=(0.87, 1), loc=2, borderaxespad=0., frameon=False)
+
+pylab.gcf().text(0.5, 1.00, 
+            'San Franciso Crime Occurence by Month',
+            horizontalalignment='center',
+            verticalalignment='top', 
+             fontsize = 28)
+<matplotlib.text.Text at 0x11e8ff860>
+
+sanfran_db['Year'].unique()
+array([2014])
+Crime by Year 2014
+pylab.rcParams['figure.figsize'] = (16.0, 5.0)
+yearMonth = sanfran_db.groupby(['Year','Month']).size()
+ax = yearMonth.plot(lw=2)
+plt.title('San Franciso Crimes Trend by Month&Year', fontsize=24)
+<matplotlib.text.Text at 0x1197a9668>
+
+Density Plot
+categories = {c:i for i,c in enumerate(sanfran_db['Category'])}
+# Get general distances based on coordinates (not used yet)
+sanfran_db['Distance'] = [np.linalg.norm((x,y)) for x,y in zip(sanfran_db.X, sanfran_db.Y)]
+# Add numerical category column (not used yet)
+sanfran_db['Category_Num'] = [categories[t] for t in sanfran_db.Category]
+sanfran_db[:1]
+IncidntNum	Category	Descript	DayOfWeek	Date	Time	PdDistrict	Resolution	Address	X	Y	Location	PdId	Hour	Month	Year	DayOfMonth	Distance	Category_Num
+Date																			
+2014-08-31	140734311	ARSON	ARSON OF A VEHICLE	6	2014-08-31	2017-06-30 23:50:00	BAYVIEW	NONE	LOOMIS ST / INDUSTRIAL ST	-122.405647	37.738322	(37.7383221869053, -122.405646994567)	14073431126031	23	8	2014	31	128.091075	28930
+from matplotlib.colors import LogNorm
+# Plot 2D histogram of data with constraint
+# Default constraint is category, which has 36 unique values (i.e. 12x3)
+def plot_data(constraint='Category', rownum=12, colnum=3):
+    _, ax = plt.subplots(nrows=rownum, ncols=colnum,figsize=(10,30))
+    i = 0
+    j = 0
+    for cat in sanfran_db[constraint].unique():
+        cat_sub = sanfran_db[sanfran_db[constraint] == cat]
+        try:
+            ax[j][i].hist2d(cat_sub.X, cat_sub.Y, bins=60, norm=LogNorm(), cmap=plt.cm.jet)
+            ax[j][i].set_title('{0} {1}'.format(cat, len(cat_sub)))
+        except(KeyError, IndexError):
+            pass
+        i+=1
+        if i > colnum-1:
+            i = 0
+            j+=1
+    plt.tight_layout()
+    plt.show()
+# Density of crime by Category
+plot_data()
+
+Incident Categorization based on this site
+http://www.legalmatch.com/law-library/article/what-are-the-different-types-of-crimes.html
+
+map_categories = {
+'[INC - CASE DC USE ONLY]': 'OTHER OFFENSES',
+'ANIMAL COMPLAINT': 'OTHER OFFENSES',
+'ARSON': 'PROPERTY',
+'ASSAULT': 'PERSONAL',
+'BIAS INCIDENT': 'INCHOATE',
+'BIKE THEFT': 'PROPERTY',
+'BRIBERY': 'PROPERTY',
+'BURGLARY': 'PROPERTY',
+'BURGLARY-SECURE PARKING-RES': 'PROPERTY',
+'CAR PROWL': 'INCHOATE',
+'COUNTERFEIT': 'PROPERTY',
+'DISORDERLY CONDUCT': 'INCHOATE',
+'DISPUTE': 'INCHOATE',
+'DISTURBANCE': 'INCHOATE',
+'DRIVING UNDER THE INFLUENCE': 'STATUTORY',
+'DRUG/NARCOTIC': 'STATUTORY',
+'DRUNKENNESS': 'STATUTORY',
+'DUI': 'STATUTORY',
+'ELUDING': 'INCHOATE',
+'EMBEZZLE': 'PROPERTY',
+'EMBEZZLEMENT': 'PROPERTY',
+'ESCAPE': 'STATUTORY',
+'EXTORTION': 'INCHOATE',
+'FALSE REPORT': 'INCHOATE',
+'FAMILY OFFENSES': 'INCHOATE',
+'FIREWORK': 'PROPERTY',
+'FORGERY': 'PROPERTY',
+'FORGERY/COUNTERFEITING': 'PROPERTY',
+'FRAUD': 'PROPERTY',
+'GAMBLING': 'PROPERTY',
+'HOMICIDE': 'PERSONAL',
+'ILLEGAL DUMPING': 'STATUTORY',
+'INJURY': 'PERSONAL',
+'KIDNAPPING': 'PERSONAL',
+'LARCENY/THEFT': 'PROPERTY',
+'LIQUOR LAWS': 'STATUTORY',
+'LIQUOR VIOLATION': 'STATUTORY',
+'LOITERING': 'INCHOATE',
+'LOST PROPERTY': 'PROPERTY',
+'MAIL THEFT': 'PROPERTY',
+'MISSING PERSON': 'PERSONAL',
+'NARCOTICS': 'STATUTORY',
+'NON-CRIMINAL': 'NON-CRIMINAL',
+'OBSTRUCT': 'PROPERTY',
+'OTHER OFFENSES': 'OTHER OFFENSES',
+'OTHER PROPERTY': 'PROPERTY',
+'PICKPOCKET': 'PROPERTY',
+'PORNOGRAPHY': 'INCHOATE',
+'PORNOGRAPHY/OBSCENE MAT': 'INCHOATE',
+'PROPERTY DAMAGE': 'PROPERTY',
+'PROSTITUTION': 'INCHOATE',
+'PUBLIC NUISANCE': 'INCHOATE',
+'PURSE SNATCH': 'PROPERTY',
+'RECKLESS BURNING': 'PROPERTY',
+'RECOVERED PROPERTY': 'PROPERTY',
+'ROBBERY': 'PROPERTY',
+'RUNAWAY': 'INCHOATE',
+'SECONDARY CODES': 'STATUTORY',
+'SHOPLIFTING': 'PROPERTY',
+'STOLEN PROPERTY': 'PROPERTY',
+'SUICIDE': 'PERSONAL',
+'SUSPICIOUS OCC': 'PROPERTY',
+'THEFT OF SERVICES': 'PROPERTY',
+'THREATS': 'INCHOATE',
+'TRAFFIC': 'STATUTORY',
+'TRESPASS': 'INCHOATE',
+'VANDALISM': 'PROPERTY',
+'VEHICLE THEFT': 'PROPERTY',
+'VIOLATION OF COURT ORDER': 'STATUTORY',
+'WARRANT ARREST': 'STATUTORY',
+'WARRANTS': 'STATUTORY',
+'WEAPON': 'STATUTORY',
+'WEAPON LAWS': 'STATUTORY'
+}
+
+# Map the incident codes to a smaller set
+seattle_db['incident_category'] = seattle_db['OffenseDescription'].apply(lambda col: map_categories[col])
+sanfran_db['incident_category'] = sanfran_db['Category'].apply(lambda col: map_categories[col])
+Incident trend by category
+by_date = seattle_db.pivot_table('OffenseNumber', aggfunc='count',
+                            index='incident_date',
+                            columns='incident_category' )
+ax = by_date.plot(figsize=(12,8))
+ax.figure.savefig('seattle_incidents_by_date.png', bbox_inches='tight')
+
+by_weekday = seattle_db.pivot_table('OffenseNumber', aggfunc='count',
+                            index='incident_weekday',
+                            columns='incident_category')   
+
+ax = by_weekday.plot(figsize=(12,8))
+ax.figure.savefig('incidents_by_weekday.png', bbox_inches='tight')
+
+by_hour = seattle_db.pivot_table('OffenseNumber', aggfunc='count',
+                            index='incident_hour',
+                            columns='incident_category')   
+ax = by_hour.plot(figsize=(12,8))
+ax.figure.savefig('incidents_by_hour.png', bbox_inches='tight')
+
+by_date = sanfran_db.pivot_table('IncidntNum', aggfunc='count',
+                            index='incident_date',
+                            columns='incident_category' )
+ax = by_date.plot(figsize=(12,8))
+ax.figure.savefig('sanfran_incidents_by_date.png', bbox_inches='tight')
+
+ 
